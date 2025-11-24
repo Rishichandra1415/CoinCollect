@@ -1,10 +1,76 @@
+html,
+body,
+#__next {
+    height: 100%;
+    margin: 0;
+    font-family: Inter, Arial, sans-serif;
+}
 
-html,body,#__next { height: 100%; margin:0; font-family: Inter, Arial, sans-serif; }
-.container { padding: 16px; max-width: 900px; margin: 0 auto; }
-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
-.btn { padding:8px 12px; border-radius:8px; background:#111; color:white; cursor:pointer; border:none; }
-.room-list { display:flex; gap:8px; flex-wrap:wrap; margin-top:8px; }
-.canvas { background:#f6f6f8; border-radius:8px; width:820px; height:520px; position:relative; overflow:hidden; }
-.player { position:absolute; width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; color:white; font-size:11px; }
-.coin { position:absolute; width:18px; height:18px; border-radius:50%; background:gold; display:flex; align-items:center; justify-content:center; font-weight:bold; }
-.info { margin-top:8px; display:flex; gap:12px; align-items:center; }
+.container {
+    padding: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #111;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+.room-list {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+}
+
+.canvas {
+    background: #f6f6f8;
+    border-radius: 8px;
+    width: 820px;
+    height: 520px;
+    position: relative;
+    overflow: hidden;
+}
+
+.player {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 11px;
+}
+
+.coin {
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: gold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.info {
+    margin-top: 8px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
