@@ -1,4 +1,10 @@
 
+# LINK:
+
+http://coincollect-production.up.railway.app
+
+
+
 # Dash & Grab — Minimal Next.js + Socket.io Prototype
 
 Quick prototype of "Dash & Grab" (Real-time arena collectathon).
